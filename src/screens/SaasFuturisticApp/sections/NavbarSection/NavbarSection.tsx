@@ -21,7 +21,8 @@ export const NavbarSection = (): JSX.Element => {
             <img 
               src="/images/4d55e289cb4fe08cdc5de9735740b222959eac46.png" 
               alt="Vaultflow icon" 
-              className="w-5 h-5"
+              className="w-5 h-5 block"
+              style={{ margin: 0, padding: 0, display: 'block' }}
             />
               <div className="[font-family:'Montserrat',Helvetica] font-bold text-[#ebebeb] text-lg sm:text-[22px] tracking-[-0.66px] leading-[22px] whitespace-nowrap">
                 Vaultflow
@@ -61,7 +62,8 @@ export const NavbarSection = (): JSX.Element => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(true)}
-            className="lg:hidden p-2 text-[#ebebeb] hover:opacity-80 transition-opacity"
+            className="lg:hidden p-2 text-[#ebebeb] hover:opacity-80 transition-opacity rounded-lg"
+            style={{ backgroundColor: 'rgba(32, 3, 94, 1)' }}
             aria-label="Open menu"
           >
             <Menu size={24} />
@@ -86,7 +88,8 @@ export const NavbarSection = (): JSX.Element => {
               <img 
                 src="/images/4d55e289cb4fe08cdc5de9735740b222959eac46.png" 
                 alt="Vaultflow icon" 
-                className="w-5 h-5"
+                className="w-5 h-5 block"
+                style={{ margin: 0, padding: 0, display: 'block' }}
               />                
               <div className="[font-family:'Montserrat',Helvetica] font-bold text-[#ebebeb] text-lg tracking-[-0.66px]">
                 Vaultflow
@@ -94,7 +97,8 @@ export const NavbarSection = (): JSX.Element => {
               </div>
               <button
                 onClick={() => setIsMenuOpen(false)}
-                className="p-2 text-[#ebebeb] hover:opacity-80 transition-opacity"
+                className="p-2 text-[#ebebeb] hover:opacity-80 transition-opacity rounded-lg"
+                style={{ backgroundColor: 'rgba(32, 3, 94, 1)' }}
                 aria-label="Close menu"
               >
                 <X size={20} />

@@ -6,14 +6,14 @@ export const HeroStackSection = (): JSX.Element => {
   return (
     <section className="flex flex-col items-center gap-12 sm:gap-16 lg:gap-20 pt-12 sm:pt-20 lg:pt-[170px] pb-12 sm:pb-16 lg:pb-20 px-4 sm:px-6 lg:px-5 relative self-stretch w-full flex-[0_0_auto]" style={{ backgroundImage: "url('/images/3ddbb9e6a26b4b73490f5d424ac3fb2428cfbf19.png')", backgroundSize: "cover" }}>      <div className="flex flex-col w-full max-w-[320px] sm:max-w-[600px] lg:max-w-[960px] items-center gap-12 sm:gap-16 lg:gap-20 relative flex-[0_0_auto]">
         <div className="flex-col items-center gap-4 sm:gap-6 self-stretch w-full flex relative flex-[0_0_auto]">
-          {/* Badge */}
+          {/* Badge - S'adapte à la longueur du texte */}
           <Badge
             variant="outline"
-            className="w-full max-w-[280px] sm:max-w-[350px] lg:max-w-[417.62px] items-center justify-center px-4 sm:px-[19.81px] py-2 sm:py-[9.91px] rounded-[61.91px] border border-solid border-[#ffffff4c] bg-transparent h-auto"
+            className="inline-flex items-center justify-center px-4 sm:px-5 lg:px-6 py-2 sm:py-[9.91px] rounded-[61.91px] border border-solid border-[#ffffff4c] bg-transparent h-auto"
           >
-            <span className="relative w-fit text-center [font-family:'Montserrat',Helvetica] font-normal text-[#f2f4f8] text-sm sm:text-base lg:text-[17px] tracking-[0] leading-[20px] sm:leading-[24px] lg:leading-[26.0px]">
-              We just raised $20M in Series B. Learn more
-            </span>
+          <span className="relative text-center [font-family:'Montserrat',Helvetica] font-normal text-[#f2f4f8] text-xs sm:text-sm lg:text-[17px] tracking-[0] leading-[18px] sm:leading-[20px] lg:leading-[26.0px] whitespace-nowrap">
+            We just raised $20M in Series B. Learn more
+          </span>
           </Badge>
 
           {/* Main Content */}
